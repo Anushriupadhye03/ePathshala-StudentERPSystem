@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student ERP System – Fullstack Project
 
 This repository contains a **full‑stack web application** designed for managing academic and administrative workflows for educational institutions.  The backend is built with **ASP.NET Core Web API** and **Entity Framework Core**, while the frontend is developed using **React** (JavaScript).  The system supports multiple roles — **Admin**, **Teacher**, **Student** and **Parent** — each with their own dashboards and permissions.
@@ -117,3 +118,7 @@ frontend/
 ## Next Steps
 
 This skeleton is intended as a starting point.  You should flesh out the controllers with full CRUD operations, implement role‑based UI in React, handle file uploads (for assignments), and add proper validation/error handling.  The goal is to provide a robust foundation upon which you can build your Student ERP system.
+=======
+# ePathshala-StudentERPSystem
+An erp system build for colleges, using dotnet backend
+>>>>>>> 97dc4d82121fba309e3b2aa2259c22969c62cb3b
